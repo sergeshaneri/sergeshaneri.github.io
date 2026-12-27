@@ -1,22 +1,143 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" class="motion-safe:scroll-smooth">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Сергей Шанэри — проекты</title>
+  <title>Сергей Шанэри — Соционика, Дизайн Человека, Духовная Психология</title>
+  <meta name="description" content="Сергей Шанэри, духовный психолог и исследователь соционики. Статьи, подкаст, авторские приложения и индивидуальные консультации.">
+  <link rel="icon" href="assets/moonlight.webp">
+  <link rel="stylesheet" href="assets/home.css">
+  <script defer src="assets/home.js"></script>
+  <script defer src="assets/signs.js"></script>
 </head>
 <body>
-  <main>
-    <h1>Проекты Сергея Шанэри</h1>
-    <ul>
-      <li><a href="/wiki/">Соционическая вики</a></li>
-      <li><a href="/invariant/">Инварианты признаков Рейнина</a></li>
-      <li><a href="/slw/">SLW — Колесо баланса</a></li>
-      <li><a href="/Socionics/">Соционический тест</a></li>
-      <li><a href="/socionics-periodic-system/">Периодическая система соционики</a></li>
-      <li><a href="/fano-plane-dichos/">Модель А × Плоскость Фано</a></li>
-      <li><a href="/semantic-forum/">Семантический форум — документация проекта</a></li>
-    </ul>
-  </main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="out" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.45"/></symbol>
+<symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.87 3.52c-.36-.3-.86-.3-1.42-.09L2.79 10.36c-1.53.6-1.61 1.48-.2 1.94l4.54 1.42 10.52-6.57c.48-.3.91-.14.54.19L9.7 14.99l-.32 4.5c.48 0 .69-.21.94-.46l2.2-2.15 4.58 3.4c.83.46 1.48.22 1.7-.81L22 4.83c.13-.63.1-1.05-.13-1.31Z"/></symbol>
+
+<symbol id="soc" viewBox="0 0 56 56"><g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"><path d="M28 3 50 15.5V40.5L28 53 6 40.5V15.5Z M28 17 38 22.5V33.5L28 39 18 33.5V22.5Z M28 3V53M6 15.5 50 40.5M6 40.5 50 15.5"/></g></symbol>
+<symbol id="hd" viewBox="0 0 56 56"><g fill="none" stroke="currentColor" stroke-width="1.35"><path d="M28 3 46 35H10L28 53 46 35M10 35 28 3 16 21H40L28 3M16 8H40L28 28ZM28 3V53M16 21 40 8M16 8 40 21M16 21 28 28 40 21M18 35 28 44 38 35"/><circle cx="28" cy="15" r="3.4" fill="currentColor"/></g></symbol>
+<symbol id="psy" viewBox="0 0 56 56"><g fill="none" stroke="currentColor" stroke-width="1.35"><ellipse cx="28" cy="28" rx="25" ry="20"/><ellipse cx="28" cy="28" rx="20" ry="16"/><ellipse cx="28" cy="28" rx="23" ry="17" transform="rotate(-23 28 28)"/><path d="M28 17 38 22.5V33.5L28 39 18 33.5V22.5Z M28 39V28L18 22.5M28 28 38 22.5"/></g></symbol>
+</defs></svg>
+<main>
+<section class="hero" id="top">
+<div class="art"><img width="1536" height="1024" class="orb" alt="Сергей Шанэри" fetchpriority="high" src="assets/sergey-orbits.png"></div>
+<header><div class="logo"><img src="assets/moonlight.webp" alt="" width="52" height="52">shaneri<span>.ru</span></div>
+<nav aria-label="Навигация"><a href="#projects" class="more">Проекты</a><a href="https://fractalsocionics.ru/reviews/" class="more">Отзывы</a><a href="#contacts" class="more">Контакты</a><a class="write" href="https://t.me/SergeyShaneri"><svg aria-hidden="true"><use href="#plane"/></svg>Написать</a></nav></header>
+<div class="intro"><h1><span>Сергей</span> <span>Шанэри</span></h1>
+<p class="roles"><span>Духовный психолог</span><span>Эксперт в системах самопознания</span><span>Исследователь соционики</span></p>
+<div class="actions"><a class="service" href="#services">Выбрать услугу<svg aria-hidden="true"><use href="#out"/></svg></a><a class="browse" href="#projects">Все проекты <span aria-hidden="true">↓</span></a></div></div>
+<nav class="paths" aria-label="Три направления">
+<a href="#socionics"><svg class="seal" aria-hidden="true"><use href="#soc"/></svg><span>Соционика</span><svg class="go" aria-hidden="true"><use href="#out"/></svg></a>
+<a href="#design"><svg class="seal" aria-hidden="true"><use href="#hd"/></svg><span>Дизайн Человека</span><svg class="go" aria-hidden="true"><use href="#out"/></svg></a>
+<a href="#psychology"><svg class="seal" aria-hidden="true"><use href="#psy"/></svg><span>Духовная Психология</span><svg class="go" aria-hidden="true"><use href="#out"/></svg></a>
+</nav>
+</section>
+<nav class="index" aria-label="Разделы сайта"><a href="#projects">Проекты</a><a href="#other">Разное</a><a href="#services">Услуги</a><a href="#contacts">Контакты</a></nav>
+<section class="chapter" id="socionics">
+  <div class="plate"><img aria-hidden="true" src="assets/hypercube.webp" width="850" height="850" alt=""><canvas width="850" height="850" aria-hidden="true"></canvas><button hidden type="button"></button></div>
+  <div><h2>Соционика</h2>
+  <p>Что вы замечаете первым, когда попадаете в незнакомое место? На типировании я слушаю, какими словами человек описывает такие ситуации. В вики разбираю, как связаны язык, признаки типа и устройство модели А.</p>
+  <div class="links"><a href="https://fractalsocionics.ru/">Фрактальная соционика<svg aria-hidden="true"><use href="#out"/></svg></a><a href="#projects">Тест и модели<svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://fractalsocionics.ru/typing/">Пройти типирование<svg aria-hidden="true"><use href="#out"/></svg></a></div></div>
+</section>
+<section class="chapter" id="design">
+  <div class="plate"><img aria-hidden="true" src="assets/vitrail.webp" width="850" height="850" alt=""><canvas width="850" height="850" aria-hidden="true"></canvas><button hidden type="button"></button></div>
+  <div><h2>Дизайн Человека</h2>
+  <p>Бодиграф — карта, которую составляют по дате, времени и месту рождения. В подкасте я рассказываю, как читаю эту карту вместе с профилем Генных Ключей. На встрече разбираем ваши примеры: как вы выбираете, когда соглашаетесь, а когда берёте время на решение.</p>
+  <div class="links"><a href="https://fractalsocionics.ru/podcast-human-design/">Подкаст о Дизайне и Генных Ключах<svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://fractalsocionics.ru/human-design/">Как проходит разбор бодиграфа<svg aria-hidden="true"><use href="#out"/></svg></a><a href="#contacts">Записаться на разбор<svg aria-hidden="true"><use href="#out"/></svg></a></div></div>
+</section>
+<section class="chapter" id="psychology">
+  <div class="plate"><img aria-hidden="true" src="assets/onyx.webp" width="850" height="850" alt=""><canvas width="850" height="850" aria-hidden="true"></canvas><button hidden type="button"></button></div>
+  <div><h2>Духовная Психология</h2>
+  <p>Бывает, разговор давно закончился, а вы всё ещё мысленно отвечаете собеседнику. С такого эпизода можно начать встречу. Что вы тогда почувствовали? О чём хотели сказать, но промолчали? Я работаю индивидуально и веду групповые медитации.</p>
+  <div class="links"><a href="https://t.me/shaneripsy">Мой канал в Telegram<svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://fractalsocionics.ru/therapy/">Индивидуальные встречи<svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://fractalsocionics.ru/teo/">Практика эмоциональной осознанности<svg aria-hidden="true"><use href="#out"/></svg></a></div></div>
+</section>
+    <section id="projects">
+      <div>
+        <h2>Проекты <sup aria-live="polite">07</sup></h2>
+        <div hidden id="filters" role="group" aria-label="Категории проектов">
+          <button aria-pressed="true">Все</button>
+          <button aria-pressed="false">Модели</button>
+          <button aria-pressed="false">Инструменты</button>
+          <button aria-pressed="false">Материалы</button>
+        </div>
+      </div>
+      <div>
+        <a href="https://fractalsocionics.ru/" data-group="Материалы">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 6q12-4 21 3 9-7 21-3v34q-12-4-21 3-9-7-21-3zM24 9v34M8 13l11 1m-11 5 11 1m-11 5 11 1m10-12 11-1m-11 7 11-1m-11 7 11-1"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>Соционическая вики</h3>
+          <p>Справочник по понятиям, типам и моделям соционики.</p>
+        </a>
+        <a href="https://shaneri.ru/Socionics/" data-group="Инструменты">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="13"/><path d="M24 1v46M1 24h46M8 8l32 32M8 40 40 8"/><path fill="currentColor" fill-opacity=".2" d="m24 7 8 9 10 8-14 4-4 10-10-4 3-10-5-12z"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>Соционический тест</h3>
+          <p>Пройдите тест, чтобы узнать свой возможный соционический тип.</p>
+        </a>
+        <a href="https://shaneri.ru/reinin-invariants/" data-group="Модели">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M24 2 44 13v22L24 46 4 35V13zM4 13l20 11 20-11M24 2v44M4 35l20-11 20 11M24 2 4 35h40zM24 46 4 13h40z"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>Инварианты признаков Рейнина</h3>
+          <p>Исследуйте связи между признаками Рейнина.</p>
+        </a>
+        <a href="https://shaneri.ru/socionics-periodic-system/" data-group="Модели">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="9" height="9"/><rect x="14" y="3" width="9" height="9"/><rect x="25" y="3" width="9" height="9"/><rect x="36" y="3" width="9" height="9"/><rect x="3" y="14" width="9" height="9"/><rect x="14" y="14" width="9" height="9"/><rect x="25" y="14" width="9" height="9"/><rect x="36" y="14" width="9" height="9"/><rect x="3" y="25" width="9" height="9"/><rect x="14" y="25" width="9" height="9"/><rect x="25" y="25" width="9" height="9"/><rect x="36" y="25" width="9" height="9"/><rect x="3" y="36" width="9" height="9"/><rect x="14" y="36" width="9" height="9"/><rect x="25" y="36" width="9" height="9"/><rect x="36" y="36" width="9" height="9"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>Периодическая система соционики</h3>
+          <p>Шестнадцать соционических типов в одной таблице.</p>
+        </a>
+        <a href="https://shaneri.ru/fano-plane-dichos/" data-group="Модели">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M24 3 2 41h44zM24 3v38M2 41l33-19M46 41 13 22"/><circle cx="24" cy="28.3" r="12.7"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>Модель А × Плоскость Фано</h3>
+          <p>Геометрическое представление связей в модели А.</p>
+        </a>
+        <a href="https://shaneri.ru/slw/" data-group="Инструменты">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="21"/><path d="M3 24h42M24 3v42M9 9l30 30M9 39 39 9M24 7a17 17 0 0 1 17 17M24 38a14 14 0 0 1-14-14M24 14a10 10 0 0 0-10 10M32 24a8 8 0 0 1-8 8"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>SLW — Колесо баланса</h3>
+          <p>Оцените, насколько вы довольны разными сферами жизни.</p>
+        </a>
+        <a href="https://shaneri.ru/semantic-forum/" data-group="Материалы">
+          <div>
+            <svg viewBox="0 0 48 48" stroke="currentColor" fill="none" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h34v24H16L6 37v-8H3zM39 15h6v23h-5v7l-9-7H18v-6M10 13h20M10 20h14"/></svg>
+            <svg aria-hidden="true"><use href="#out"/></svg>
+          </div>
+          <h3>Семантический форум</h3>
+          <p>Документация проекта и принципы работы форума.</p>
+        </a>
+      </div>
+<a href="https://fractalsocionics.ru/applications/">Обзор приложений<svg aria-hidden="true"><use href="#out"/></svg></a></section>
+<section class="row" id="other"><h2>Разное</h2><div class="links">
+<a href="https://t.me/shaneristihi">Мои стихи<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://t.me/fractalscn">Фрактальная соционика в Telegram<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://t.me/shaneripsy">Канал о психологии<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://fractalsocionics.ru/video/">Видеотека<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://github.com/sergeshaneri">Проекты на GitHub<svg aria-hidden="true"><use href="#out"/></svg></a>
+</div></section>
+<section class="row" id="services"><h2>Мои услуги</h2><div class="links">
+<a href="https://fractalsocionics.ru/typing/">Соционическое типирование<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://fractalsocionics.ru/human-design/">Дизайн Человека и Генные Ключи<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://fractalsocionics.ru/therapy/">Духовная психотерапия<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://fractalsocionics.ru/teo/">ТЭО · групповая практика<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://fractalsocionics.ru/services/">Все услуги и обучение<svg aria-hidden="true"><use href="#out"/></svg></a>
+<a href="https://fractalsocionics.ru/reviews/">Отзывы<svg aria-hidden="true"><use href="#out"/></svg></a>
+</div></section>
+<section class="row" id="contacts"><div><h2>Контакты</h2><p>Напишите, что хотите обсудить. Если сомневаетесь, какой формат выбрать, расскажите о своей ситуации.</p></div><div class="links"><a href="https://t.me/SergeyShaneri">Telegram · @SergeyShaneri<svg aria-hidden="true"><use href="#out"/></svg></a><a href="mailto:shaneri.ser@gmail.com">shaneri.ser@gmail.com<svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://vk.com/shaneri">ВКонтакте<svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://fractalsocionics.ru/contact/">Другие способы связи<svg aria-hidden="true"><use href="#out"/></svg></a></div></section>
+</main>
+<footer><span>© Сергей Шанэри</span><a href="#top">Наверх ↑</a></footer>
 </body>
 </html>

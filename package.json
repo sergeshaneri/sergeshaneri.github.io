@@ -1,0 +1,12 @@
+{
+  "name": "shaneri-home",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/home.css -o ./assets/home.css --minify"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
