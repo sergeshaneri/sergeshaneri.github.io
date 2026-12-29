@@ -269,3 +269,19 @@ main section.row:not(.hero) > div:first-child p {max-width:38ch;line-height:1.6;
  .actions .service,.actions .browse {font-size:14px}
  #services .write {font-size:15px;padding-inline:14px}
 }
+
+/* Cosmos */
+.logo img{mix-blend-mode:screen;mask-image:radial-gradient(circle,black 56%,transparent 71%)}
+.logo span {color:#c8adff;font-weight:450}
+.write svg {color:#de9bff}
+.paths .seal, #services .links .mini, [data-group] svg:first-child {color:#da91ff}
+.paths a:first-child .seal, #services .links a:first-child .mini {color:#bf91ff}
+.paths a:nth-child(2) .seal, #services .links a:nth-child(2) .mini {color:#d4a2ff}
+.paths a:hover .seal {color:#ffe2fa}
+h1 {font-size:min(8.5vw,12svh,158px);line-height:.91}
+h1 span {display:block}
+h1 .hyphen {display:inline-block;width:.24em;height:.036em;min-height:2px;vertical-align:.18em;margin-left:.035em;background:currentColor;overflow:hidden;text-indent:-2em;font-style:normal}
+h1 span+span {color:#e1caff}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ h1 {font-size:clamp(38px,min(13vw,6.4svh),68px);line-height:.94}
+}
