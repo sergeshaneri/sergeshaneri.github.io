@@ -1,0 +1,27 @@
+.art .orb.lights{mix-blend-mode:screen;mask-image:radial-gradient(ellipse 23% 47% at 50% 30%,transparent 73%,black 100%);pointer-events:none}
+.atlas .art .lights{opacity:.67;scale:1;filter:hue-rotate(-16deg)}
+.silk .art .lights{opacity:.97}
+.atlas .logo img{mask-image:radial-gradient(circle,black 61%,transparent 72%)}
+.atlas .paths a:first-child .seal,.atlas .logo span{color:#92daff}
+.plate .field,.plate:after{position:absolute;inset:0;pointer-events:none}
+.plate .field{background:var(--drawing) center / contain no-repeat}
+.plate .field:before{content:'';position:absolute;inset:0;background:radial-gradient(closest-side,color-mix(in srgb,var(--tone) 9%,transparent),transparent)}
+.plate img,.plate canvas{scale:.82;filter:brightness(1.16) saturate(1.45) drop-shadow(0 0 5px color-mix(in srgb,var(--tone) 34%,transparent))}
+.plate:after{content:'';background:linear-gradient(135deg,#3c76ff 14%,var(--tone) 33%,#d480ff 51%,#45ceff 71%,#9671ff);mix-blend-mode:color;opacity:.75;mask-image:radial-gradient(closest-side,#000 67%,transparent 100%)}
+#design .plate:after{background:linear-gradient(30deg,#55b7ff,#df60ff 39%,#ffd4a4 61%,#aa91ff);opacity:.62}
+#psychology .plate:after{mask-image:radial-gradient(closest-side,transparent 24%,black 46%,black 63%,transparent 92%);opacity:.8}
+.plate button{z-index:2}
+.silk .field:after{content:'';position:absolute;inset:0;background:center/contain no-repeat url(orbit.png);transform:rotate(-15deg) scale(1.07);mix-blend-mode:screen;opacity:.95}
+.silk #design .field:after{transform:rotate(53deg) scale(1.04);filter:hue-rotate(42deg)}
+.silk #psychology .field:after{transform:rotate(136deg) scale(1.08)}
+.silk .plate img,.silk .plate canvas{scale:.93}
+.atlas .plate img,.atlas .plate canvas{scale:.79}
+.atlas .plate:after{opacity:.52}
+.atlas #socionics .plate:after{background:linear-gradient(20deg,#738bff,#64eaff 50%,#8593ff);opacity:.91}
+@media(prefers-reduced-motion:no-preference){.plate .field{animation:sky 180s linear infinite paused}.plate.live:has(button[aria-label^="Приостановить"]) .field{animation-play-state:running}}
+@keyframes sky{to{rotate:1turn}}
+main{overflow-x:clip}
+.plate{background:#07050e}
+.plate .field{mix-blend-mode:screen}
+.art .orb.lights{mask-image:radial-gradient(ellipse 23% 47% at 50% 30%,transparent 73%,black 100%),linear-gradient(to bottom,transparent,#000 14%,#000 82%,transparent),linear-gradient(to right,transparent,#000 11%,#000 90%,transparent);mask-composite:intersect}
+.atlas .art .orb.lights{opacity:.75;filter:brightness(1.3) hue-rotate(-28deg);transform:translate(-50%,-50%) rotate(-6deg) scale(.96,.87)}
